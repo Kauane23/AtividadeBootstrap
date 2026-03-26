@@ -1,0 +1,80 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+   <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.8/dist/css/bootstrap.min.css" rel="stylesheet" integrity="sha384-sRIl4kxILFvY47J16cr9ZwB07vP4J8+LH7qKQnuqkuIAvNWLzeN8tE5YBujZqJLB" crossorigin="anonymous">
+  <title>Document</title>
+</head>
+<body class="bg-light p-4">
+   <div class="container bg-success text-white text-center p-5 rounded shadow-lg">
+    <h1 class="display-5 fw-bold"> Bem-vindo ao Boodstrap </h1>
+    <p class="lead"> Crie layouts incríveis de forma rápida digitando pouco css puro</p>
+    <!-- Para chamar o id de uma div coloca o # antes -->
+    <button class="btn btn-light btn-lg fw-bold mt-3" data-bs-toggle="modal" data-bs-target="#modal-Aviso">Clique aqui</button>
+    <button class="btn btn-info btn-lg fw-bold position-fixed top-0 start-50 translate-middle-x mt-4" data-bs-toggle="modal" data-bs-target="#modalDetalhes">Detalhe do Exercício</button>
+  </div>
+  <!-- Sistema de grid -->
+  <div class="container mt-5">
+     <div class="row g-3">
+
+      <div class="col-md-4">
+        <div class="card shadow-sm border-0">
+          <div class="card-body text-center p-5">
+            <h5 class="card-title text-primary fw-bold">Responsividade</h5>
+            <p class="card-text text-muted">A interface adapta-se automaticamente a tablet e celulares</p>
+          </div>          
+        </div>
+      </div>
+
+       <div class="col-md-4">
+        <div class="card shadow-sm border-0">
+          <div class="card-body text-center p-5">
+            <h5 class="card-title text-primary fw-bold">Desing pronto</h5>
+            <p class="card-text text-muted">Uma classe já estilizada as sombras </p>
+          </div>          
+        </div>
+      </div>
+
+      <div class="col-md-4">
+        <div class="card shadow-sm border-0">
+          <div class="card-body text-center p-5">
+            <h5 class="card-title text-primary fw-bold">Desing pronto</h5>
+            <p class="card-text text-muted">Uma classe já estilizada as sombras </p>
+          </div>          
+        </div>
+      </div>
+
+    </div>
+  </div>
+   <div class="modal fade" id="modal-Aviso" tabindex="-1">
+    <div class="modal-dialog modal-dialog-centered">
+      <div class="modal-content border-0 shadow-lg"> 
+        <div class="modal-header bg-warning"> 
+          <h5 class="modal-title fw-bold">Que legal</h5>
+          <button type="button" class="btn-close" data-bs-dismiss="modal"></button>
+        </div>
+        <div class="modal-body text-center p-5">
+          <p class="fs-5 md-0"> O componente Modal funcionou perfeitamente!</p>
+        </div>
+      </div>
+    </div>
+   </div>
+   <div class="modal fade" id="modalDetalhes" tabindex="-1">
+    <div class="modal-dialog modal-dialog-centered">
+      <div class="modal-content border-0 shadow-lg"> 
+        <div class="modal-header bg-warning"> 
+          <h5 class="modal-title fw-bold">Que legal</h5>
+          <button type="button" class="btn-close" data-bs-dismiss="modal"></button>
+        </div>
+        <div class="modal-body text-center p-5">
+          <p class="fs-5 md-0"> O componente Modal funcionou perfeitamente!</p>
+        </div>
+      </div>
+    </div>
+   </div>
+    <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.8/dist/js/bootstrap.bundle.min.js" integrity="sha384-FKyoEForCGlyvwx9Hj09JcYn3nv7wiPVlz7YYwJrWVcXK/BmnVDxM+D2scQbITxI" crossorigin="anonymous"></script>
+</body>
+</html>
